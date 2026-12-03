@@ -21588,5 +21588,50 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796229007457_641602.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796229010738_ZETIAN%20ALLSTAR.zip",
     "sort": "7"
+  },
+  "Zetian-1796334692625-2274dm": {
+    "hero": "Zetian",
+    "type": "Skin",
+    "skin_name": "Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796333204400_641630.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796333204400_641630.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796333209554_ZETIAN%20CC.zip",
+    "sort": "8"
+  },
+  "Franco-1796334692625-76m36u": {
+    "hero": "Franco",
+    "type": "Skin",
+    "skin_name": "Kui",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Franco/1796334045069_641828.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Franco/1796334045069_641828.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Franco/1796334047768_FRANCO%20X%20KUI.zip",
+    "sort": "12"
+  },
+  "Minotaur-1796334692625-xm4jsp": {
+    "hero": "Minotaur",
+    "type": "Skin",
+    "skin_name": "New Epic",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Minotaur/1796334174684_641830.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Minotaur/1796334174684_641830.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Minotaur/1796334178944_MINO%20EPIC.zip",
+    "sort": "5"
+  },
+  "Argus-1796334692625-tflezg": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Dante",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334373360_641832.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334373360_641832.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334376778_ARGUS%20X%20DANTE.zip",
+    "sort": "24"
+  },
+  "Argus-1796334692625-j015jf": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Yhwac",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334517879_641834.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334517879_641834.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334522322_ARGUS%20X%20YHWAC.zip",
+    "sort": "25"
   }
 }
