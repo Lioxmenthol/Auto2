@@ -21633,5 +21633,68 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334517879_641834.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334522322_ARGUS%20X%20YHWAC.zip",
     "sort": "25"
+  },
+  "Argus-1796336031647-x3hk5q": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Aartox",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334766137_641836.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334766137_641836.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334769799_ARGUS%20X%20AARTOX.zip",
+    "sort": "26"
+  },
+  "Argus-1796336031648-baqu67": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Denji Chainsaw v2",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334982541_641840.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334982541_641840.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796334987619_ARGUS%20X%20DENJI%20V2.zip",
+    "sort": "27"
+  },
+  "Argus-1796336031648-r0f7m1": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Hidan v3",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335181154_641841.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335181154_641841.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335184110_ARGUS%20X%20HIDAN.zip",
+    "sort": "28"
+  },
+  "Argus-1796336031648-bo7v8j": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Okarun",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335388993_641844.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335388993_641844.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335394567_ARGUS%20X%20OKARUN.zip",
+    "sort": "29"
+  },
+  "Argus-1796336031648-nwqlmm": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Kaneki",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335451677_641842.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335451677_641842.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796335454324_ARGUS%20X%20KANEKI.zip",
+    "sort": "30"
+  },
+  "Zetian-1796336031648-846mqz": {
+    "hero": "Zetian",
+    "type": "Skin",
+    "skin_name": "Basic to Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335531961_641631.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335531961_641631.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335535442_ZETIAN%20BASIC%20TO%20CC.zip",
+    "sort": "9"
+  },
+  "Zetian-1796336031648-qkzsct": {
+    "hero": "Zetian",
+    "type": "Skin",
+    "skin_name": "Starlight to Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335618219_641632.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335618219_641632.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Zetian/1796335622779_ZETIAN%20STAR%20TO%20CC.zip",
+    "sort": "10"
   }
 }
