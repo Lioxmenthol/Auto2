@@ -21705,5 +21705,41 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796538541269_641629.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796538547596_IXIA%20CC.zip",
     "sort": "4"
+  },
+  "Ixia-1796567266333-129nl8": {
+    "hero": "Ixia",
+    "type": "Skin",
+    "skin_name": "Basic to Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566437981_641633.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566437981_641633.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566441962_IXIA%20BASIC%20TO%20CC.zip",
+    "sort": "5"
+  },
+  "Ixia-1796567266333-l8kbs1": {
+    "hero": "Ixia",
+    "type": "Skin",
+    "skin_name": "Starlight to Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566532023_641634.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566532023_641634.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566536307_IXIA%20STAR%20TO%20CC.zip",
+    "sort": "6"
+  },
+  "Ixia-1796567266333-8h24ip": {
+    "hero": "Ixia",
+    "type": "Skin",
+    "skin_name": "Metro Zero to Collector",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566745291_641635.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566745291_641635.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Ixia/1796566752386_IXIA%20METRO%20ZERO%20TO%20CC.zip",
+    "sort": "7"
+  },
+  "Argus-1796567266333-lz31lr": {
+    "hero": "Argus",
+    "type": "Skin",
+    "skin_name": "Guts",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796567258260_641846.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Argus/1796567258260_641846.jpg",
+    "url": "https://github.com/Lioxmenthol/SC-UNLOCK-TRAIL-2025/releases/download/Argus_x_guts/ARGUS.X.GUTS.zip",
+    "sort": "31"
   }
 }
