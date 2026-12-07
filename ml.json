@@ -21858,5 +21858,68 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Kadita/1796571779342_642397.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Kadita/1796571782883_KADITA%20STARLIGHT%20TO%20KATARA%20BETA.zip",
     "sort": "12"
+  },
+  "! All Custom Map-1796667569846-ijal1r": {
+    "hero": "! All Custom Map",
+    "type": "Remove",
+    "skin_name": "Backup",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667137910_348716.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667137910_348716.jpg",
+    "url": "https://github.com/Lioxmenthol/SC-UNLOCK-TRAIL-2025/releases/download/Backup_map_sanctum/MAP.BACKUP.SANCTUM.ISLAND.zip",
+    "sort": "1"
+  },
+  "! All Custom Map-1796667569847-nl4pgo": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "Winter Night ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667228062_642575.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667228062_642575.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667232081_MAP%20WINTER%20NIGHT%20-%20HIGH.zip",
+    "sort": "2"
+  },
+  "! All Custom Map-1796667569847-en4l85": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "Lava ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667289474_642574.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667289474_642574.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667293278_MAP%20LAVA%20-%20HIGH.zip",
+    "sort": "3"
+  },
+  "! All Custom Map-1796667569847-hdjdei": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "Beach ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667375514_642573.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667375514_642573.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667379339_MAP%20BEACH%20-%20HIGH.zip",
+    "sort": "4"
+  },
+  "! All Custom Map-1796667569847-mbetyx": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "Night ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667428990_642578.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667428990_642578.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667432862_MAP%20NIGHT%20MODE%20-%20HIGH.zip",
+    "sort": "5"
+  },
+  "! All Custom Map-1796667569847-plt59y": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "Mpl ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667452585_642577.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667452585_642577.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667456170_MAP%20MPL%20-%20HIGH.zip",
+    "sort": "6"
+  },
+  "! All Custom Map-1796667569847-38sj6b": {
+    "hero": "! All Custom Map",
+    "type": "Skin",
+    "skin_name": "League of legends ~ Set Graphic High",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667506532_642576.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667506532_642576.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667510569_MAP%20LEAGUE%20OF%20LEGENDS%20-%20HIGH.zip",
+    "sort": "7"
   }
 }
