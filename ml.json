@@ -21921,5 +21921,41 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667506532_642576.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/!%20All%20Custom%20Map/1796667510569_MAP%20LEAGUE%20OF%20LEGENDS%20-%20HIGH.zip",
     "sort": "7"
+  },
+  "Lukas-1797000563837-4a0lfz": {
+    "hero": "Lukas",
+    "type": "Skin",
+    "skin_name": "Goku",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000302443_643235.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000302443_643235.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000306001_LUKAS%20X%20GOKU.zip",
+    "sort": "5"
+  },
+  "Lukas-1797000563837-i80baj": {
+    "hero": "Lukas",
+    "type": "Skin",
+    "skin_name": "Madara",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000328215_643236.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000328215_643236.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000331128_LUKAS%20X%20MADARA.zip",
+    "sort": "6"
+  },
+  "Lukas-1797000563837-tysv1x": {
+    "hero": "Lukas",
+    "type": "Skin",
+    "skin_name": "Basic to Minato",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000448456_643239.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000448456_643239.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000451805_LUKAS%20BASIC%20TO%20MINATO.zip",
+    "sort": "7"
+  },
+  "Lukas-1797000563837-993yus": {
+    "hero": "Lukas",
+    "type": "Skin",
+    "skin_name": "Minato",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000535258_643237.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000535258_643237.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1797000538790_LUKAS%20X%20MINATO.zip",
+    "sort": "8"
   }
 }
