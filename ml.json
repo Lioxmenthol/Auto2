@@ -22245,5 +22245,32 @@
     "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Roger/1798478796007_646278.jpg",
     "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Roger/1798478801134_ROGER%20SPECIAL.zip",
     "sort": "9"
+  },
+  "Chou-1798649145385-iwgrbq": {
+    "hero": "Chou",
+    "type": "Skin",
+    "skin_name": "Ultraman Leo",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Chou/1798648858623_647879.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Chou/1798648858623_647879.jpg",
+    "url": "https://github.com/Lioxmenthol/SC-UNLOCK-TRAIL-2025/releases/download/Chou_x_Ultraman_Leo/CHOU.X.ULTRAMAN.LEO.zip",
+    "sort": "15"
+  },
+  "Badang-1798649145385-thavfp": {
+    "hero": "Badang",
+    "type": "Skin",
+    "skin_name": "Ultraman Dyna",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Badang/1798648927370_647877.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Badang/1798648927370_647877.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Badang/1798648930441_BADANG%20X%20ULTRAMAN%20DYNA.zip",
+    "sort": "17"
+  },
+  "Lukas-1798649145385-l0l35j": {
+    "hero": "Lukas",
+    "type": "Skin",
+    "skin_name": "Ash Groudon",
+    "img": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1798649103855_648155.jpg",
+    "img2": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1798649103855_648155.jpg",
+    "url": "https://raw.githubusercontent.com/Lioxmenthol/Auto2/main/uploads/Lukas/1798649106693_LUKAS%20X%20ASH%20GROUDON.zip",
+    "sort": "13"
   }
 }
